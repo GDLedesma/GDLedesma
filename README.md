@@ -8,7 +8,7 @@
 
 ### 🧡 Sobre mí
 
-Soy una apasionada de los datos. Trabajo en el sector salud desde 2021: pasé por prestaciones médicas en un hospital, por el control de facturación del lado de la obra social y por autorizaciones en una prepaga. Ahí aprendí que detrás de cada registro hay un paciente/afiliad@, y que un dato bien cuidado ahorra tiempo, plata y errores.
+Soy una apasionada de los datos. Trabajo en el sector salud desde 2021: pasé por prestaciones médicas en un hospital, por el control de facturación del lado de la obra social y por autorizaciones en una prepaga. Ahí aprendí que detrás de cada registro hay una persona, y que un dato bien cuidado ahorra tiempo, plata y errores.
 
 Hoy estoy dando mis primeros pasos en IT como consultora funcional jr. en sistemas de salud. Mi objetivo es crecer hasta convertirme en **ingeniera de datos con perfil de seguridad**: construir datos confiables, pero también protegidos, algo clave cuando se trabaja con información tan sensible como la de salud.
 
@@ -25,7 +25,7 @@ Hoy estoy dando mis primeros pasos en IT como consultora funcional jr. en sistem
 ![Excel](https://img.shields.io/badge/Excel-2A211D?style=for-the-badge&logo=microsoftexcel&logoColor=C8834F)
 ![Azure](https://img.shields.io/badge/Azure-2A211D?style=for-the-badge&logo=microsoftazure&logoColor=C8834F)
 ![Tableau](https://img.shields.io/badge/Tableau-2A211D?style=for-the-badge&logo=tableau&logoColor=C8834F)
-![Java](https://img.shields.io/badge/Java-2A211D?style=for-the-badge&logo=openjdk&logoColor=C8834F)
+![Java](https://img.shields.io/badge/Java-2A211D?style=for-the-badge)
 
 ### 📂 Proyectos
 - [**Auditoría de presupuestos vs convenios**](https://github.com/GDLedesma/auditoria-de-presupuestos): detección de presupuestos de prácticas convenidas que no requerían autorización. SQL Server + Power BI.
